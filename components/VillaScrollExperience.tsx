@@ -77,6 +77,11 @@ export default function VillaScrollExperience() {
         return;
       }
 
+      if (targetId.startsWith("#")) {
+        lenis.scrollTo(targetId, { duration: 1.3 });
+        return;
+      }
+
       const room = ROOM_TIMELINE.find((item) => item.id === targetId);
       if (room) {
         scrollToRoom(room);

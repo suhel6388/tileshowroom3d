@@ -12,10 +12,10 @@ export interface VillaHeroProps {
 }
 
 const NAV_ITEMS = [
-  { label: "Architecture", roomId: "entrance" },
-  { label: "Spaces", roomId: "living-room" },
-  { label: "Materials", roomId: "kitchen" },
-  { label: "Garden", roomId: "garden" },
+  { label: "Slabs", target: "living-room" },
+  { label: "Collections", target: "#designs" },
+  { label: "Atelier", target: "#about" },
+  { label: "Contact", target: "#contact" },
 ];
 
 export default function VillaHero({
@@ -65,7 +65,7 @@ export default function VillaHero({
             <path d="M9 20V13H15V20" stroke="currentColor" strokeWidth="1.25" />
           </svg>
           <span className="text-[11px] font-medium tracking-[0.32em] uppercase">
-            Villa Aurelia
+            Aurelia Marble
           </span>
         </a>
 
@@ -78,7 +78,7 @@ export default function VillaHero({
             <button
               key={item.label}
               type="button"
-              onClick={() => onNavigate?.(item.roomId)}
+              onClick={() => onNavigate?.(item.target)}
               className="cursor-pointer text-[11px] font-medium tracking-[0.22em] text-white/80 uppercase transition-colors duration-200 hover:text-white"
             >
               {item.label}

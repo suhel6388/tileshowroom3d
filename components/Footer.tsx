@@ -27,7 +27,7 @@ export default function Footer() {
             <path d="M9 20V13H15V20" stroke="currentColor" strokeWidth="1.25" />
           </svg>
           <span className="text-[11px] font-medium tracking-[0.32em] uppercase">
-            Villa Aurelia
+            Aurelia Marble
           </span>
         </div>
 
@@ -47,7 +47,7 @@ export default function Footer() {
         </nav>
 
         <p className="text-[11px] tracking-[0.16em] text-white/40">
-          © 2026 Villa Aurelia Atelier. All rights reserved.
+          © 2026 Aurelia Marble Showroom. All rights reserved.
         </p>
       </div>
     </footer>
