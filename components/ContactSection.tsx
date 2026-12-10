@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import SectionReveal from "@/components/SectionReveal";
 
 export default function ContactSection() {
   const [name, setName] = useState("");
@@ -20,8 +21,8 @@ export default function ContactSection() {
       id="contact"
       className="relative z-10 border-t border-white/10 bg-neutral-950 px-6 py-24 text-white sm:px-12 lg:px-20 lg:py-32"
     >
-      <div className="mx-auto max-w-6xl">
-        <div className="mb-12 flex items-center gap-3">
+      <SectionReveal className="mx-auto w-full max-w-6xl">
+        <div className="mb-10 flex items-center gap-3">
           <span className="font-mono text-[11px] tracking-[0.25em] text-white/45">
             03
           </span>
@@ -31,23 +32,23 @@ export default function ContactSection() {
           </span>
         </div>
 
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
-          <div className="flex flex-col justify-between gap-10 lg:col-span-5">
+        <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12 lg:gap-16">
+          <div className="flex flex-col gap-10 lg:col-span-5">
             <div>
               <h2 className="text-3xl font-light tracking-tight text-white/95 sm:text-4xl">
                 Arrange a Private Viewing
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-neutral-400 sm:text-base">
-                Connect with our architectural concierge to schedule an on-site
-                walkthrough, request material samples, or discuss bespoke
-                commissioning.
+                Connect with our showroom concierge to schedule an on-site
+                walkthrough, request stone &amp; porcelain sample boxes, or
+                discuss bespoke slab fabrication.
               </p>
             </div>
 
             <div className="space-y-6 border-t border-white/10 pt-8 text-sm">
               <div>
                 <div className="text-[10px] font-medium tracking-[0.24em] text-white/50 uppercase">
-                  Atelier
+                  Showroom
                 </div>
                 <div className="mt-1.5 text-neutral-200">
                   Via Aurelia Antica 42, Costa Smeralda
@@ -58,7 +59,7 @@ export default function ContactSection() {
                   Direct Concierge
                 </div>
                 <div className="mt-1.5 text-neutral-200">
-                  concierge@villaaurelia.studio
+                  concierge@aureliamarble.studio
                 </div>
               </div>
               <div>
@@ -83,7 +84,7 @@ export default function ContactSection() {
                     Thank you, {name}.
                   </h3>
                   <p className="max-w-md text-sm leading-relaxed text-neutral-400">
-                    Our architectural concierge will respond to{" "}
+                    Our showroom concierge will respond to{" "}
                     <span className="text-neutral-200">{email}</span> within one
                     business day regarding your {interest.toLowerCase()} request.
                   </p>
@@ -154,14 +155,14 @@ export default function ContactSection() {
                       className="mt-2.5 w-full rounded-xl border border-white/12 bg-neutral-950/80 px-4 py-3 text-sm text-white focus:border-white/35 focus:outline-none"
                     >
                       <option value="Private Viewing">Private Viewing</option>
-                      <option value="Architectural Dossier">
-                        Architectural Dossier
+                      <option value="Slab &amp; Tile Dossier">
+                        Slab &amp; Tile Dossier
                       </option>
                       <option value="Material Sample Box">
                         Material Sample Box
                       </option>
-                      <option value="Bespoke Commission">
-                        Bespoke Commission
+                      <option value="Bespoke Fabrication">
+                        Bespoke Fabrication
                       </option>
                     </select>
                   </div>
@@ -178,7 +179,7 @@ export default function ContactSection() {
                       rows={4}
                       value={message}
                       onChange={(e) => setMessage(e.target.value)}
-                      placeholder="Preferred dates or specific spatial questions..."
+                      placeholder="Preferred dates or specific slab / tile inquiries..."
                       className="mt-2.5 w-full resize-none rounded-xl border border-white/12 bg-neutral-950/60 px-4 py-3 text-sm text-white placeholder:text-neutral-600 focus:border-white/35 focus:outline-none"
                     />
                   </div>
@@ -194,7 +195,7 @@ export default function ContactSection() {
             </div>
           </div>
         </div>
-      </div>
+      </SectionReveal>
     </section>
   );
 }
