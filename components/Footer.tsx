@@ -1,5 +1,6 @@
 import React from "react";
 import SectionReveal from "@/components/SectionReveal";
+import BrandLogo from "@/components/BrandLogo";
 
 const COLLECTION_LINKS = [
   { label: "Calacatta & Statuario", href: "#designs" },
@@ -21,30 +22,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-12 lg:gap-10">
           {/* Brand & Positioning */}
           <div className="lg:col-span-4">
-            <div className="flex items-center gap-3 text-white/95">
-              <svg
-                width="22"
-                height="22"
-                viewBox="0 0 24 24"
-                fill="none"
-                aria-hidden="true"
-                className="text-white"
-              >
-                <path
-                  d="M3 20V8.5L12 3L21 8.5V20"
-                  stroke="currentColor"
-                  strokeWidth="1.25"
-                />
-                <path
-                  d="M9 20V13H15V20"
-                  stroke="currentColor"
-                  strokeWidth="1.25"
-                />
-              </svg>
-              <span className="text-[11px] font-medium tracking-[0.32em] uppercase">
-                Aurelia Marble
-              </span>
-            </div>
+            <BrandLogo size={26} />
             <p className="mt-5 max-w-xs text-xs leading-relaxed text-neutral-400 sm:text-sm">
               Architectural marble slabs, large-format porcelain tiles, and
               bespoke natural stone surfaces curated for enduring spaces.
@@ -105,12 +83,12 @@ export default function Footer() {
         </div>
 
         <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-8 text-[11px] tracking-[0.16em] text-white/40 sm:flex-row sm:items-center">
-          <p>© 2026 Aurelia Marble &amp; Tiles. All rights reserved.</p>
+          <p>© 2026 TILE ZONE. All rights reserved.</p>
           <div className="flex items-center gap-6 uppercase">
-            <a href="#contact" className="transition-colors hover:text-white/75">
+            <a href="#contact" className="transition-colors hover:text-[#F3E29F]">
               Trade Program
             </a>
-            <a href="#contact" className="transition-colors hover:text-white/75">
+            <a href="#contact" className="transition-colors hover:text-[#F3E29F]">
               Sample Requests
             </a>
           </div>

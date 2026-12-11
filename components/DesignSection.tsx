@@ -57,11 +57,11 @@ export default function DesignSection() {
           <div className="mb-12 grid grid-cols-1 items-end gap-6 lg:grid-cols-12 lg:gap-16">
             <div className="lg:col-span-6">
               <div className="mb-4 flex items-center gap-3">
-                <span className="font-mono text-[11px] tracking-[0.25em] text-white/45">
+                <span className="font-mono text-[11px] tracking-[0.25em] text-[#D4AF37]/80">
                   02
                 </span>
-                <span className="h-[1px] w-6 bg-white/20" />
-                <span className="text-[11px] font-medium tracking-[0.28em] text-white/60 uppercase">
+                <span className="h-[1px] w-6 bg-[#D4AF37]/40" />
+                <span className="text-[11px] font-medium tracking-[0.28em] text-[#F3E29F]/80 uppercase">
                   Signature Designs
                 </span>
               </div>
@@ -84,7 +84,7 @@ export default function DesignSection() {
               delay={(idx % 2) * 0.1}
               className="h-full"
             >
-              <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-white/12 bg-white/[0.02] transition-colors duration-300 hover:border-white/25">
+              <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-white/12 bg-white/[0.02] transition-colors duration-300 hover:border-[#D4AF37]/40">
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-neutral-900">
                   <Image
                     src={card.image}

@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import BrandLogo from "@/components/BrandLogo";
 
 export interface VillaHeroProps {
   /** Whether the initial preloader has finished and the hero UI should be visible. */
@@ -49,24 +50,7 @@ export default function VillaHero({
           }}
           className="flex items-center gap-3 text-white/95 transition-opacity hover:opacity-80"
         >
-          <svg
-            width="24"
-            height="24"
-            viewBox="0 0 24 24"
-            fill="none"
-            aria-hidden="true"
-            className="text-white"
-          >
-            <path
-              d="M3 20V8.5L12 3L21 8.5V20"
-              stroke="currentColor"
-              strokeWidth="1.25"
-            />
-            <path d="M9 20V13H15V20" stroke="currentColor" strokeWidth="1.25" />
-          </svg>
-          <span className="text-[11px] font-medium tracking-[0.32em] uppercase">
-            Aurelia Marble
-          </span>
+          <BrandLogo size={28} />
         </a>
 
         {/* Top-right: Minimal navigation bar */}

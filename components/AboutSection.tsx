@@ -36,11 +36,11 @@ export default function AboutSection() {
 
       <SectionReveal className="mx-auto w-full max-w-6xl">
         <div className="mb-10 flex items-center gap-3">
-          <span className="font-mono text-[11px] tracking-[0.25em] text-white/45">
+          <span className="font-mono text-[11px] tracking-[0.25em] text-[#D4AF37]/80">
             01
           </span>
-          <span className="h-[1px] w-6 bg-white/20" />
-          <span className="text-[11px] font-medium tracking-[0.28em] text-white/60 uppercase">
+          <span className="h-[1px] w-6 bg-[#D4AF37]/40" />
+          <span className="text-[11px] font-medium tracking-[0.28em] text-[#F3E29F]/80 uppercase">
             About Us
           </span>
         </div>
@@ -70,7 +70,7 @@ export default function AboutSection() {
           {PILLARS.map((pillar) => (
             <div
               key={pillar.label}
-              className="flex h-full flex-col justify-between rounded-2xl border border-white/10 bg-white/[0.02] p-7 backdrop-blur-sm transition-colors duration-300 hover:border-white/20 hover:bg-white/[0.04]"
+              className="flex h-full flex-col justify-between rounded-2xl border border-white/10 bg-white/[0.02] p-7 backdrop-blur-sm transition-colors duration-300 hover:border-[#D4AF37]/35 hover:bg-white/[0.04]"
             >
               <div>
                 <div className="font-mono text-2xl font-light tracking-tight text-white sm:text-3xl">

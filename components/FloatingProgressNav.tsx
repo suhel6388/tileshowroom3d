@@ -40,7 +40,7 @@ export default function FloatingProgressNav({
                 <span
                   className={`text-[10px] font-medium tracking-[0.22em] uppercase transition-all duration-300 ${
                     isActive
-                      ? "translate-x-0 text-white opacity-100"
+                      ? "translate-x-0 text-[#F3E29F] opacity-100"
                       : "translate-x-1 text-white/60 opacity-0 group-hover:translate-x-0 group-hover:opacity-100"
                   }`}
                 >
@@ -50,8 +50,8 @@ export default function FloatingProgressNav({
                 <span
                   className={`block h-[2px] rounded-full transition-all duration-300 ease-out ${
                     isActive
-                      ? "w-7 bg-white shadow-[0_0_8px_rgba(255,255,255,0.65)]"
-                      : "w-3 bg-white/35 group-hover:w-5 group-hover:bg-white/75"
+                      ? "w-7 bg-[#D4AF37] shadow-[0_0_10px_rgba(212,175,55,0.7)]"
+                      : "w-3 bg-white/35 group-hover:w-5 group-hover:bg-[#D4AF37]/75"
                   }`}
                 />
               </button>

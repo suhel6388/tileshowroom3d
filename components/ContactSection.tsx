@@ -23,11 +23,11 @@ export default function ContactSection() {
     >
       <SectionReveal className="mx-auto w-full max-w-6xl">
         <div className="mb-10 flex items-center gap-3">
-          <span className="font-mono text-[11px] tracking-[0.25em] text-white/45">
+          <span className="font-mono text-[11px] tracking-[0.25em] text-[#D4AF37]/80">
             03
           </span>
-          <span className="h-[1px] w-6 bg-white/20" />
-          <span className="text-[11px] font-medium tracking-[0.28em] text-white/60 uppercase">
+          <span className="h-[1px] w-6 bg-[#D4AF37]/40" />
+          <span className="text-[11px] font-medium tracking-[0.28em] text-[#F3E29F]/80 uppercase">
             Contact Us
           </span>
         </div>
@@ -96,7 +96,7 @@ export default function ContactSection() {
                       setEmail("");
                       setMessage("");
                     }}
-                    className="mt-4 cursor-pointer rounded-full border border-white/20 px-6 py-2.5 text-[11px] font-medium tracking-[0.22em] text-white uppercase transition-colors hover:border-white/40 hover:bg-white/10"
+                    className="mt-4 cursor-pointer rounded-full border border-[#D4AF37]/50 px-6 py-2.5 text-[11px] font-medium tracking-[0.22em] text-[#F3E29F] uppercase transition-colors hover:border-[#D4AF37] hover:bg-[#D4AF37]/10"
                   >
                     Send Another Inquiry
                   </button>
@@ -186,7 +186,7 @@ export default function ContactSection() {
 
                   <button
                     type="submit"
-                    className="w-full cursor-pointer rounded-full border border-white/20 bg-white px-7 py-3.5 text-[11px] font-medium tracking-[0.24em] text-neutral-950 uppercase transition-all duration-300 hover:bg-neutral-200 sm:w-auto"
+                    className="w-full cursor-pointer rounded-full border border-[#F3E29F]/40 bg-[#D4AF37] px-7 py-3.5 text-[11px] font-semibold tracking-[0.24em] text-neutral-950 uppercase shadow-[0_0_24px_rgba(212,175,55,0.22)] transition-all duration-300 hover:bg-[#E5C65C] sm:w-auto"
                   >
                     Request Private Viewing
                   </button>

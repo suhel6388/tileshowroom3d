@@ -361,7 +361,7 @@ export const VillaCanvas = forwardRef<VillaCanvasHandle, VillaCanvasProps>(
 
               <div className="h-[2px] w-full overflow-hidden rounded-full bg-neutral-800">
                 <div
-                  className="h-full bg-white transition-[width] duration-150 ease-out"
+                  className="h-full bg-[#D4AF37] transition-[width] duration-150 ease-out"
                   style={{ width: `${progress}%` }}
                 />
               </div>
